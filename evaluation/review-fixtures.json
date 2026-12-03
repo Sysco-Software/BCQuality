@@ -125,6 +125,7 @@
         "use-setautocalcfields-for-per-row-flowfields",
         "temporary-tables-have-no-database-cost",
         "use-setloadfields-for-partial-records",
+        "setloadfields-before-reading-wide-base-tables",
         "addloadfields-for-trigger-only-fields-on-api-pages",
         "prefer-modifyall-over-per-row-modify",
         "al-methods-limited-during-write-transactions",
